@@ -1,0 +1,106 @@
+export interface VocabWord {
+  jp: string
+  kana: string
+  romaji: string
+  meaning: string
+  category: string
+}
+
+export const categories = ['Greetings', 'People', 'Time', 'Daily Life', 'Food & Drink', 'Places', 'Adjectives', 'Verbs'] as const
+
+export const n5Vocab: VocabWord[] = [
+  // Greetings
+  { jp: 'おはようございます', kana: 'おはようございます', romaji: 'ohayou gozaimasu', meaning: 'good morning', category: 'Greetings' },
+  { jp: 'こんにちは', kana: 'こんにちは', romaji: 'konnichiwa', meaning: 'hello; good afternoon', category: 'Greetings' },
+  { jp: 'こんばんは', kana: 'こんばんは', romaji: 'konbanwa', meaning: 'good evening', category: 'Greetings' },
+  { jp: 'さようなら', kana: 'さようなら', romaji: 'sayounara', meaning: 'goodbye', category: 'Greetings' },
+  { jp: 'ありがとうございます', kana: 'ありがとうございます', romaji: 'arigatou gozaimasu', meaning: 'thank you', category: 'Greetings' },
+  { jp: 'すみません', kana: 'すみません', romaji: 'sumimasen', meaning: 'excuse me; sorry', category: 'Greetings' },
+  { jp: 'はい', kana: 'はい', romaji: 'hai', meaning: 'yes', category: 'Greetings' },
+  { jp: 'いいえ', kana: 'いいえ', romaji: 'iie', meaning: 'no', category: 'Greetings' },
+  { jp: 'お願いします', kana: 'おねがいします', romaji: 'onegai shimasu', meaning: 'please', category: 'Greetings' },
+  { jp: 'はじめまして', kana: 'はじめまして', romaji: 'hajimemashite', meaning: 'nice to meet you', category: 'Greetings' },
+  // People
+  { jp: '私', kana: 'わたし', romaji: 'watashi', meaning: 'I; me', category: 'People' },
+  { jp: 'あなた', kana: 'あなた', romaji: 'anata', meaning: 'you', category: 'People' },
+  { jp: '彼', kana: 'かれ', romaji: 'kare', meaning: 'he; boyfriend', category: 'People' },
+  { jp: '彼女', kana: 'かのじょ', romaji: 'kanojo', meaning: 'she; girlfriend', category: 'People' },
+  { jp: '先生', kana: 'せんせい', romaji: 'sensei', meaning: 'teacher', category: 'People' },
+  { jp: '学生', kana: 'がくせい', romaji: 'gakusei', meaning: 'student', category: 'People' },
+  { jp: '友達', kana: 'ともだち', romaji: 'tomodachi', meaning: 'friend', category: 'People' },
+  { jp: '家族', kana: 'かぞく', romaji: 'kazoku', meaning: 'family', category: 'People' },
+  { jp: '子供', kana: 'こども', romaji: 'kodomo', meaning: 'child', category: 'People' },
+  { jp: '会社員', kana: 'かいしゃいん', romaji: 'kaishain', meaning: 'office worker', category: 'People' },
+  // Time
+  { jp: '今日', kana: 'きょう', romaji: 'kyou', meaning: 'today', category: 'Time' },
+  { jp: '明日', kana: 'あした', romaji: 'ashita', meaning: 'tomorrow', category: 'Time' },
+  { jp: '昨日', kana: 'きのう', romaji: 'kinou', meaning: 'yesterday', category: 'Time' },
+  { jp: '今', kana: 'いま', romaji: 'ima', meaning: 'now', category: 'Time' },
+  { jp: '毎日', kana: 'まいにち', romaji: 'mainichi', meaning: 'every day', category: 'Time' },
+  { jp: '朝', kana: 'あさ', romaji: 'asa', meaning: 'morning', category: 'Time' },
+  { jp: '昼', kana: 'ひる', romaji: 'hiru', meaning: 'noon; daytime', category: 'Time' },
+  { jp: '夜', kana: 'よる', romaji: 'yoru', meaning: 'night', category: 'Time' },
+  { jp: '週末', kana: 'しゅうまつ', romaji: 'shuumatsu', meaning: 'weekend', category: 'Time' },
+  { jp: '時間', kana: 'じかん', romaji: 'jikan', meaning: 'time; hour', category: 'Time' },
+  // Daily life
+  { jp: '家', kana: 'いえ', romaji: 'ie', meaning: 'house; home', category: 'Daily Life' },
+  { jp: '学校', kana: 'がっこう', romaji: 'gakkou', meaning: 'school', category: 'Daily Life' },
+  { jp: '会社', kana: 'かいしゃ', romaji: 'kaisha', meaning: 'company', category: 'Daily Life' },
+  { jp: '仕事', kana: 'しごと', romaji: 'shigoto', meaning: 'work; job', category: 'Daily Life' },
+  { jp: '本', kana: 'ほん', romaji: 'hon', meaning: 'book', category: 'Daily Life' },
+  { jp: '電話', kana: 'でんわ', romaji: 'denwa', meaning: 'telephone', category: 'Daily Life' },
+  { jp: 'お金', kana: 'おかね', romaji: 'okane', meaning: 'money', category: 'Daily Life' },
+  { jp: '天気', kana: 'てんき', romaji: 'tenki', meaning: 'weather', category: 'Daily Life' },
+  { jp: '写真', kana: 'しゃしん', romaji: 'shashin', meaning: 'photo', category: 'Daily Life' },
+  { jp: '荷物', kana: 'にもつ', romaji: 'nimotsu', meaning: 'luggage', category: 'Daily Life' },
+  // Food & Drink
+  { jp: '水', kana: 'みず', romaji: 'mizu', meaning: 'water', category: 'Food & Drink' },
+  { jp: 'お茶', kana: 'おちゃ', romaji: 'ocha', meaning: 'tea', category: 'Food & Drink' },
+  { jp: 'ご飯', kana: 'ごはん', romaji: 'gohan', meaning: 'rice; meal', category: 'Food & Drink' },
+  { jp: 'パン', kana: 'パン', romaji: 'pan', meaning: 'bread', category: 'Food & Drink' },
+  { jp: '肉', kana: 'にく', romaji: 'niku', meaning: 'meat', category: 'Food & Drink' },
+  { jp: '魚', kana: 'さかな', romaji: 'sakana', meaning: 'fish', category: 'Food & Drink' },
+  { jp: '野菜', kana: 'やさい', romaji: 'yasai', meaning: 'vegetables', category: 'Food & Drink' },
+  { jp: '果物', kana: 'くだもの', romaji: 'kudamono', meaning: 'fruit', category: 'Food & Drink' },
+  { jp: '牛乳', kana: 'ぎゅうにゅう', romaji: 'gyuunyuu', meaning: 'milk', category: 'Food & Drink' },
+  { jp: 'ビール', kana: 'ビール', romaji: 'biiru', meaning: 'beer', category: 'Food & Drink' },
+  // Places
+  { jp: '駅', kana: 'えき', romaji: 'eki', meaning: 'train station', category: 'Places' },
+  { jp: '空港', kana: 'くうこう', romaji: 'kuukou', meaning: 'airport', category: 'Places' },
+  { jp: '銀行', kana: 'ぎんこう', romaji: 'ginkou', meaning: 'bank', category: 'Places' },
+  { jp: '病院', kana: 'びょういん', romaji: 'byouin', meaning: 'hospital', category: 'Places' },
+  { jp: '図書館', kana: 'としょかん', romaji: 'toshokan', meaning: 'library', category: 'Places' },
+  { jp: '郵便局', kana: 'ゆうびんきょく', romaji: 'yuubinkyoku', meaning: 'post office', category: 'Places' },
+  { jp: '店', kana: 'みせ', romaji: 'mise', meaning: 'shop', category: 'Places' },
+  { jp: 'スーパー', kana: 'スーパー', romaji: 'suupaa', meaning: 'supermarket', category: 'Places' },
+  { jp: 'レストラン', kana: 'レストラン', romaji: 'resutoran', meaning: 'restaurant', category: 'Places' },
+  { jp: '公園', kana: 'こうえん', romaji: 'kouen', meaning: 'park', category: 'Places' },
+  // Adjectives
+  { jp: '大きい', kana: 'おおきい', romaji: 'ookii', meaning: 'big', category: 'Adjectives' },
+  { jp: '小さい', kana: 'ちいさい', romaji: 'chiisai', meaning: 'small', category: 'Adjectives' },
+  { jp: '新しい', kana: 'あたらしい', romaji: 'atarashii', meaning: 'new', category: 'Adjectives' },
+  { jp: '古い', kana: 'ふるい', romaji: 'furui', meaning: 'old', category: 'Adjectives' },
+  { jp: '良い', kana: 'よい', romaji: 'yoi', meaning: 'good', category: 'Adjectives' },
+  { jp: '悪い', kana: 'わるい', romaji: 'warui', meaning: 'bad', category: 'Adjectives' },
+  { jp: '高い', kana: 'たかい', romaji: 'takai', meaning: 'high; expensive', category: 'Adjectives' },
+  { jp: '安い', kana: 'やすい', romaji: 'yasui', meaning: 'cheap', category: 'Adjectives' },
+  { jp: '暑い', kana: 'あつい', romaji: 'atsui', meaning: 'hot (weather)', category: 'Adjectives' },
+  { jp: '寒い', kana: 'さむい', romaji: 'samui', meaning: 'cold (weather)', category: 'Adjectives' },
+  { jp: '美味しい', kana: 'おいしい', romaji: 'oishii', meaning: 'delicious', category: 'Adjectives' },
+  { jp: '楽しい', kana: 'たのしい', romaji: 'tanoshii', meaning: 'fun', category: 'Adjectives' },
+  // Verbs
+  { jp: '食べる', kana: 'たべる', romaji: 'taberu', meaning: 'to eat', category: 'Verbs' },
+  { jp: '飲む', kana: 'のむ', romaji: 'nomu', meaning: 'to drink', category: 'Verbs' },
+  { jp: '行く', kana: 'いく', romaji: 'iku', meaning: 'to go', category: 'Verbs' },
+  { jp: '来る', kana: 'くる', romaji: 'kuru', meaning: 'to come', category: 'Verbs' },
+  { jp: '見る', kana: 'みる', romaji: 'miru', meaning: 'to see; to watch', category: 'Verbs' },
+  { jp: '聞く', kana: 'きく', romaji: 'kiku', meaning: 'to listen; to ask', category: 'Verbs' },
+  { jp: '話す', kana: 'はなす', romaji: 'hanasu', meaning: 'to speak', category: 'Verbs' },
+  { jp: '読む', kana: 'よむ', romaji: 'yomu', meaning: 'to read', category: 'Verbs' },
+  { jp: '書く', kana: 'かく', romaji: 'kaku', meaning: 'to write', category: 'Verbs' },
+  { jp: '買う', kana: 'かう', romaji: 'kau', meaning: 'to buy', category: 'Verbs' },
+  { jp: '寝る', kana: 'ねる', romaji: 'neru', meaning: 'to sleep', category: 'Verbs' },
+  { jp: '起きる', kana: 'おきる', romaji: 'okiru', meaning: 'to wake up', category: 'Verbs' },
+  { jp: 'する', kana: 'する', romaji: 'suru', meaning: 'to do', category: 'Verbs' },
+  { jp: '勉強する', kana: 'べんきょうする', romaji: 'benkyou suru', meaning: 'to study', category: 'Verbs' },
+]
