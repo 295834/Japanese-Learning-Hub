@@ -23,9 +23,8 @@ on:
   workflow_dispatch:
 
 env:
-  AZURE_WEBAPP_NAME:Japanese_Learning_Hub    # set this to your application's name
-AZURE_WEBAPP_PACKAGE_PATH: ' C:\Users\IT\OneDrive\Documents\Japanese_Learning_Hub_\app>'      # set this to the path to your web app project, defaults to the repository root
-NODE_VERSION: '24.19.0'                # set this to the node version to use
+  AZURE_WEBAPP_NAME: Japanese_Learning_Hub
+  NODE_VERSION: "24.x"
 
 permissions:
   contents: read
